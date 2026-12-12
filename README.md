@@ -3,6 +3,11 @@ ernilambar/difftor
 
 Diff helper - Compare two sources (URLs, directories, or zip files) and generate an HTML diff file.
 
+[![Latest release](https://img.shields.io/github/v/release/ernilambar/difftor?style=flat&logo=github&label=release&color=007ec6)](https://github.com/ernilambar/difftor/releases/latest)
+[![Lint](https://img.shields.io/github/actions/workflow/status/ernilambar/difftor/php-lint.yml?branch=main&style=flat&logo=github&label=Lint)](https://github.com/ernilambar/difftor/actions/workflows/php-lint.yml)
+[![PHP 8.3 or later](https://img.shields.io/badge/PHP-8.3%2B-777BB4?style=flat&logo=php&logoColor=white)](composer.json)
+[![License](https://img.shields.io/github/license/ernilambar/difftor?style=flat&label=License&color=007ec6)](LICENSE)
+
 Quick links: [Using](#using) | [Installing](#installing) | [Development](#development)
 
 ## Using
