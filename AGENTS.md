@@ -48,6 +48,19 @@ DifftorCommand (Console)
 - Temp directories created for URL downloads and zip extractions are cleaned up after diff generation.
 - Output is a single self-contained HTML file saved to system temp dir (or `--output-dir`).
 
+## Changelog
+
+`CHANGELOG.md` is managed with `npx @nilambar/flatlog` and MUST stay valid.
+
+```bash
+npx @nilambar/flatlog validate            # Verify changelog structure
+npx @nilambar/flatlog next                # Add an unreleased block after a release
+npx @nilambar/flatlog bullet "Added: X"   # Insert a bullet
+npx @nilambar/flatlog release 2.0.1       # Promote the unreleased block to a release
+```
+
+Run `npx @nilambar/flatlog validate` before every commit and fix all reported errors. The release workflow publishes release bodies from `get-release-notes <version>` output, so a malformed changelog blocks the release.
+
 ## Conventions
 
 - **Tab indentation** for PHP files (not spaces). Configure your editor accordingly.
