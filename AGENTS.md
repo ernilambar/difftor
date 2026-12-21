@@ -50,16 +50,16 @@ DifftorCommand (Console)
 
 ## Changelog
 
-`CHANGELOG.md` is managed with `npx @nilambar/flatlog` and MUST stay valid.
+`CHANGELOG.md` is managed with `npx --yes @nilambar/flatlog@3.2.0` (config: `.flatlogrc.json`) and MUST stay valid. Run `validate` before every commit.
 
 ```bash
-npx @nilambar/flatlog validate            # Verify changelog structure
-npx @nilambar/flatlog next                # Add an unreleased block after a release
-npx @nilambar/flatlog bullet "Added: X"   # Insert a bullet
-npx @nilambar/flatlog release 2.0.1       # Promote the unreleased block to a release
+npx --yes @nilambar/flatlog@3.2.0 validate
+npx --yes @nilambar/flatlog@3.2.0 next
+npx --yes @nilambar/flatlog@3.2.0 bullet "Added: X"
+npx --yes @nilambar/flatlog@3.2.0 release patch   # or explicit version
 ```
 
-Run `npx @nilambar/flatlog validate` before every commit and fix all reported errors. The release workflow publishes release bodies from `get-release-notes <version>` output, so a malformed changelog blocks the release.
+Bullets use `Added:`, `Changed:`, or `Fixed:` in that order, max 120 chars, capital first word. The release workflow runs `validate <version>` and publishes `get-release-notes <version>` output.
 
 ## Conventions
 

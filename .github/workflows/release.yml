@@ -38,7 +38,9 @@ jobs:
         run: |
           version="${GITHUB_REF_NAME#v}"
 
-          notes="$(npx --yes @nilambar/flatlog@3.1.0 get-release-notes "$version")"
+          npx --yes @nilambar/flatlog@3.2.0 validate "$version"
+
+          notes="$(npx --yes @nilambar/flatlog@3.2.0 get-release-notes "$version")"
           [ -n "$notes" ] || { echo "no notes for $version" >&2; exit 1; }
 
           # The release being published has no release entry yet, so

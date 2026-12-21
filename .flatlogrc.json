@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ernilambar/flatlog/main/flatlogrc.schema.json",
+  "titlePattern": "^# .*Changelog$",
+  "versionPattern": "## {{version}} - YYYY-MM-DD",
+  "bulletSign": "- ",
+  "allowedPrefixes": ["Added:", "Changed:", "Fixed:"],
+  "initialReleaseText": "Initial release",
+  "maxLineLength": 120,
+  "enforcePrefixOrder": true,
+  "enforceCapitalization": true,
+  "versionScheme": "semver"
+}
