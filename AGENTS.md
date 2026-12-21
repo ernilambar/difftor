@@ -50,7 +50,7 @@ DifftorCommand (Console)
 
 ## Changelog
 
-`CHANGELOG.md` is managed with `npx --yes @nilambar/flatlog@3.2.0` (config: `.flatlogrc.json`) and MUST stay valid. Run `validate` before every commit.
+`CHANGELOG.md` is managed with `npx --yes @nilambar/flatlog@3.2.0` and MUST stay valid. Run `validate` before every commit.
 
 ```bash
 npx --yes @nilambar/flatlog@3.2.0 validate
