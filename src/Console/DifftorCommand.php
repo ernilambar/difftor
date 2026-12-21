@@ -132,7 +132,7 @@ class DifftorCommand extends Command
 	 */
 	private static function parseSize($value)
 	{
-		$value = trim((string) $value);
+		$value = trim((string) $value, " \n\r\t\v\x00");
 		if ('' === $value) {
 			throw new InvalidArgumentException('value cannot be empty');
 		}

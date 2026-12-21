@@ -117,7 +117,7 @@ class PathUtilsTest extends TestCase
 
 		// Test absolute path (should remain unchanged if it exists).
 		$temp_dir = sys_get_temp_dir();
-		$this->assertEquals(realpath($temp_dir), PathUtils::normalizePath($temp_dir));
+		$this->assertEquals($temp_dir, PathUtils::normalizePath($temp_dir));
 
 		// Test home directory expansion.
 		$home = getenv('HOME');

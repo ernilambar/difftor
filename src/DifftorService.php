@@ -174,8 +174,8 @@ class DifftorService
 	 */
 	public function generateDiff($old_source, $new_source, $output_dir = null)
 	{
-		$old_trimmed = trim($old_source);
-		$new_trimmed = trim($new_source);
+		$old_trimmed = trim($old_source, " \n\r\t\v\x00");
+		$new_trimmed = trim($new_source, " \n\r\t\v\x00");
 
 		$path1 = PathUtils::normalizePath($old_trimmed);
 		$path2 = PathUtils::normalizePath($new_trimmed);

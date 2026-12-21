@@ -117,7 +117,7 @@ class HtmlUtils
 	 */
 	private static function labelForSource($source)
 	{
-		$source = trim($source);
+		$source = trim($source, " \n\r\t\v\x00");
 		if ('' === $source) {
 			return '';
 		}
@@ -186,7 +186,7 @@ class HtmlUtils
 		$diff_css_path = dirname((new ReflectionClass(DiffHelper::class))->getFileName()) . '/../example/diff-table.css';
 		$diff_css      = file_get_contents($diff_css_path);
 
-		$label       = (null === $title_label || '' === trim((string) $title_label)) ? 'Diff Comparison' : (string) $title_label;
+		$label       = (null === $title_label || '' === trim((string) $title_label, " \n\r\t\v\x00")) ? 'Diff Comparison' : (string) $title_label;
 		$title_html  = htmlspecialchars('Difftor: ' . $label, ENT_QUOTES, 'UTF-8');
 		$heading_html = htmlspecialchars($label, ENT_QUOTES, 'UTF-8');
 		$stats_html   = self::renderStats($stats ?? []);
